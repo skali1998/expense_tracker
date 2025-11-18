@@ -4,7 +4,7 @@ A Python-powered command-line tool to log, analyze, and sync your personal expen
 🚀 Features
 Add expenses with category and notes
 Generate monthly reports (text or JSON)
-Sync data to mock cloud providers (AWS, Google Drive)
+Sync data to mock cloud providers (AWS,AZure,Google Drive)
 Store data in CSV format
 Configurable via environment variables or JSON
 Fully typed and testable
